@@ -46,3 +46,10 @@ SELECT siswa.nama, AVG(nilai.nilai) AS rata_nilai
 FROM siswa
 JOIN nilai ON siswa.id = nilai.siswa_id
 GROUP BY siswa.nama;
+
+
+-- Mengubah jurusan salah satu siswa
+UPDATE siswa SET jurusan = 'Bahasa' WHERE id = 2;
+
+-- Menghapus salah satu data nilai
+DELETE FROM nilai WHERE id = 3;

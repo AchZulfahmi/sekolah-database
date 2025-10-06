@@ -15,3 +15,21 @@ CREATE TABLE nilai (
     mata_pelajaran VARCHAR(100),
     nilai INT
 );
+
+
+INSERT INTO siswa (nama, umur, jurusan)
+VALUES 
+('Andi', 16, 'IPA'),
+('Budi', 17, 'IPS'),
+('Citra', 16, 'IPA'),
+('Dewi', 17, 'Bahasa'),
+('Eko', 16, 'IPS');
+
+INSERT INTO nilai (siswa_id, mata_pelajaran, nilai)
+VALUES
+(1, 'Matematika', 85),
+(1, 'Fisika', 90),
+(2, 'Ekonomi', 88),
+(3, 'Kimia', 75),
+(4, 'Bahasa Inggris', 95),
+(5, 'Sosiologi', 80);
